@@ -1,0 +1,35 @@
+
+{
+  "music": [
+    {
+      "theme": "christmas",
+      "genre": "holiday jazz",
+      "file": "christmas_jazz.mp3",
+      "license_verified": false
+    },
+    {
+      "theme": "winter",
+      "genre": "soft piano",
+      "file": "winter_piano.mp3",
+      "license_verified": false
+    },
+    {
+      "theme": "halloween",
+      "genre": "dark ambient",
+      "file": "halloween_ambient.mp3",
+      "license_verified": false
+    },
+    {
+      "theme": "autumn",
+      "genre": "relaxing jazz",
+      "file": "autumn_jazz.mp3",
+      "license_verified": false
+    },
+    {
+      "theme": "summer",
+      "genre": "chill instrumental",
+      "file": "summer_chill.mp3",
+      "license_verified": false
+    }
+  ]
+}
