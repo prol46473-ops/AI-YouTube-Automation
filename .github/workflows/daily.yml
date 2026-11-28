@@ -1,3 +1,4 @@
+
 name: Daily YouTube Automation
 
 on:
@@ -10,15 +11,31 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Install FFmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Install dependencies
+        run: pip install Pillow
+
       - name: Render video
         run: python render.py
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: winter-video
+          path: output/winter_video.mp4
+          if-no-files-found: error
+          retention-days: 7
+
+
