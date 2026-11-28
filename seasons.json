@@ -1,0 +1,81 @@
+
+{
+  "timezone": "Europe/Ljubljana",
+  "music_types": [
+    "instrumental",
+    "holiday"
+  ],
+  "months": {
+    "1": {
+      "theme": "Winter",
+      "music": ["Piano", "Ambient", "Jazz"],
+      "video_search": ["snowy cabin", "winter fireplace"]
+    },
+    "2": {
+      "theme": "Winter Romance",
+      "music": ["Soft Piano", "Romantic Jazz"],
+      "video_search": ["snowy romantic cabin", "winter evening"]
+    },
+    "3": {
+      "theme": "Spring",
+      "music": ["Relaxing Piano", "Nature Ambient"],
+      "video_search": ["spring forest", "flowers in rain"]
+    },
+    "4": {
+      "theme": "Spring Rain",
+      "music": ["Soft Jazz", "Ambient"],
+      "video_search": ["rainy window", "spring garden"]
+    },
+    "5": {
+      "theme": "Spring Nature",
+      "music": ["Piano", "Relaxing Instrumental"],
+      "video_search": ["green forest", "spring flowers"]
+    },
+    "6": {
+      "theme": "Summer",
+      "music": ["Summer Jazz", "Chill Instrumental"],
+      "video_search": ["summer beach", "ocean sunset"]
+    },
+    "7": {
+      "theme": "Summer Relax",
+      "music": ["Chillout", "Soft Piano"],
+      "video_search": ["tropical beach", "summer sunset"]
+    },
+    "8": {
+      "theme": "Summer Nights",
+      "music": ["Ambient", "Smooth Jazz"],
+      "video_search": ["summer night", "starry sky"]
+    },
+    "9": {
+      "theme": "Autumn",
+      "music": ["Autumn Jazz", "Piano"],
+      "video_search": ["autumn forest", "fall cabin"]
+    },
+    "10": {
+      "theme": "Halloween",
+      "music": ["Dark Ambient", "Halloween Instrumental"],
+      "video_search": ["Halloween house", "autumn fireplace"]
+    },
+    "11": {
+      "theme": "Cozy Winter",
+      "music": ["Winter Piano", "Soft Jazz"],
+      "video_search": ["snowy cabin", "cozy fireplace"]
+    },
+    "12": {
+      "theme": "Christmas",
+      "music": ["Christmas Instrumental", "Holiday Jazz"],
+      "video_search": ["Christmas cabin", "Christmas fireplace"]
+    }
+  },
+  "video": {
+    "duration_minutes": 60,
+    "resolution": "1920x1080",
+    "realistic": true,
+    "loop": true
+  },
+  "publishing": {
+    "uploads_per_day": 1,
+    "privacy": "private"
+  }
+}
+
