@@ -1,0 +1,13 @@
+{
+  "channel": "YouTube",
+  "video_duration_minutes": 60,
+  "uploads_per_day": 1,
+  "season_detection": true,
+  "auto_music_selection": true,
+  "loop_video": true,
+  "auto_thumbnail": true,
+  "auto_title": true,
+  "auto_description": true,
+  "upload_privacy": "private",
+  "timezone": "Europe/Ljubljana"
+}
