@@ -1,0 +1,29 @@
+
+{
+  "videos": [
+    {
+      "theme": "winter",
+      "name": "Cozy Winter Fireplace",
+      "file": "winter_fireplace.mp4",
+      "approved": false
+    },
+    {
+      "theme": "christmas",
+      "name": "Christmas Luxury Cabin",
+      "file": "christmas_cabin.mp4",
+      "approved": false
+    },
+    {
+      "theme": "autumn",
+      "name": "Rainy Autumn Window",
+      "file": "autumn_rain.mp4",
+      "approved": false
+    },
+    {
+      "theme": "summer",
+      "name": "Summer Ocean Sunset",
+      "file": "summer_ocean.mp4",
+      "approved": false
+    }
+  ]
+}
